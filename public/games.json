@@ -1,0 +1,122 @@
+[
+  {
+    "id": "1",
+    "title": "Warfront Alpha",
+    "coverPhoto": "https://i.pinimg.com/1200x/6e/7f/96/6e7f96b9707efc430811279cbb9a4e2a.jpg",
+    "category": "Action Shooter",
+    "downloadLink": "https://www.ea.com/games/battlefield/battlefield-1",
+    "description": "Warfront Alpha is a large-scale battlefield shooter set in epic World War I scenarios with intense multiplayer action.",
+    "ratings": "4.7",
+    "developer": "Infinity Forge"
+  },
+  {
+    "id": "2",
+    "title": "Modern Combat Ops",
+    "coverPhoto": "https://i.pinimg.com/1200x/e6/ec/06/e6ec06072d8087b34b84e19c340db1e1.jpg",
+    "category": "Military Shooter",
+    "downloadLink": "https://www.ea.com/games/battlefield/battlefield-4",
+    "description": "Modern Combat Ops delivers contemporary warfare with high-tech weaponry, vehicles, and strategic multiplayer maps.",
+    "ratings": "4.1",
+    "developer": "NovaTech Games"
+  },
+  {
+    "id": "3",
+    "title": "Frontline Vengeance",
+    "coverPhoto": "https://i.pinimg.com/1200x/e4/be/73/e4be73f861be9a334fb961db2013b5d5.jpg",
+    "category": "War Strategy",
+    "downloadLink": "https://www.ea.com/games/battlefield/battlefield-v",
+    "description": "Frontline Vengeance takes players to World War II with destructible environments and massive team-based battles.",
+    "ratings": "4.4",
+    "developer": "IronSight Studios"
+  },
+  {
+    "id": "4",
+    "title": "Future Warfare 2042",
+    "coverPhoto": "https://i.pinimg.com/736x/16/0d/a9/160da9ca58e674cfbbb2eb20b47c8633.jpg",
+    "category": "Sci-Fi FPS",
+    "downloadLink": "https://www.ea.com/games/battlefield/battlefield-2042",
+    "description": "Future Warfare 2042 is a next-gen FPS with futuristic gadgets, massive maps, and dynamic weather battles.",
+    "ratings": "4.2",
+    "developer": "Quantum Edge"
+  },
+  {
+    "id": "5",
+    "title": "Destruction Squad",
+    "coverPhoto": "https://i.pinimg.com/1200x/22/9f/f9/229ff917feb725c2a24769dbfc138bae.jpg",
+    "category": "Tactical Shooter",
+    "downloadLink": "https://www.ea.com/games/battlefield/battlefield-bad-company-2",
+    "description": "Destruction Squad is known for destructible environments, squad-based combat, and intense multiplayer mayhem.",
+    "ratings": "4.8",
+    "developer": "Crimson Core Games"
+  },
+  {
+    "id": "6",
+    "title": "Combat Heroes",
+    "coverPhoto": "https://i.pinimg.com/736x/11/53/0a/11530a0fa1b38f8f57db99bd5b10b016.jpg",
+    "category": "Team Tactics",
+    "downloadLink": "https://www.ea.com/games/battlefield/battlefield-bad-company",
+    "description": "Combat Heroes features team tactics, destructible cover, and cinematic missions in modern warfare.",
+    "ratings": "4.6",
+    "developer": "Titan Forge"
+  },
+  {
+    "id": "7",
+    "title": "WWII Frontlines",
+    "coverPhoto": "https://i.pinimg.com/1200x/1d/9b/5b/1d9b5ba96c2e7ad2ebf52d690e659e6e.jpg",
+    "category": "Historical Warfare",
+    "downloadLink": "https://www.ea.com/games/battlefield/battlefield-1942",
+    "description": "WWII Frontlines immerses players in classic World War II combat with vehicles, planes, and large-scale multiplayer maps.",
+    "ratings": "4.0",
+    "developer": "Legacy Interactive"
+  },
+  {
+    "id": "8",
+    "title": "Cartoon Warfare Heroes",
+    "coverPhoto": "https://i.pinimg.com/736x/c4/b9/6a/c4b96a41d7f32db0e4740d27eeef5dd0.jpg",
+    "category": "Casual Shooter",
+    "downloadLink": "https://www.ea.com/games/battlefield/battlefield-heroes",
+    "description": "Cartoon Warfare Heroes offers a fun, stylized shooter experience with team battles and casual gameplay.",
+    "ratings": "4.9",
+    "developer": "Funverse Studios"
+  },
+  {
+    "id": "9",
+    "title": "Modern Battlefield Online",
+    "coverPhoto": "https://i.pinimg.com/736x/71/2c/01/712c01b63f4322033af7c7dd99b9a90d.jpg",
+    "category": "Online Multiplayer",
+    "downloadLink": "https://www.ea.com/games/battlefield/battlefield-online",
+    "description": "Modern Battlefield Online is a team-based FPS with modern military scenarios and tactical multiplayer action.",
+    "ratings": "4.1",
+    "developer": "BlueRay Interactive"
+  },
+  {
+    "id": "10",
+    "title": "Vietnam Warfront",
+    "coverPhoto": "https://i.pinimg.com/736x/6f/b9/ae/6fb9ae7a0ae4e30cdfb3bebbd31ad8f8.jpg",
+    "category": "Historical Shooter",
+    "downloadLink": "https://www.ea.com/games/battlefield/battlefield-vietnam",
+    "description": "Vietnam Warfront recreates the Vietnam War with authentic weapons, vehicles, and jungle warfare combat.",
+    "ratings": "4.2",
+    "developer": "Phoenix Digital"
+  },
+  {
+    "id": "11",
+    "title": "Modern Combat 2",
+    "coverPhoto": "https://i.pinimg.com/1200x/68/d8/0f/68d80f22c959b7601e89a2eeee021eab.jpg",
+    "category": "Realistic Shooter",
+    "downloadLink": "https://www.ea.com/games/battlefield/battlefield-2",
+    "description": "Modern Combat 2 features team-based objectives, vehicles, and realistic modern combat environments.",
+    "ratings": "4.7",
+    "developer": "Vertex Games"
+  },
+  {
+    "id": "12",
+    "title": "Futuristic Battle 2142",
+    "coverPhoto": "https://i.pinimg.com/736x/f2/df/c7/f2dfc73493b1e9a8c3c8c71bc0336b77.jpg",
+    "category": "Future Combat",
+    "downloadLink": "https://www.ea.com/games/battlefield/battlefield-2142",
+    "description": "Futuristic Battle 2142 is set in the future with high-tech vehicles, weapons, and massive multiplayer arenas.",
+    "ratings": "4.4",
+    "developer": "CyberNova Studios"
+  }
+]
