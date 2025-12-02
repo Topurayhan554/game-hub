@@ -5,6 +5,7 @@ import GameSection from "../pages/GameSection";
 import NewsLetter from "../pages/NewsLetter";
 import { Link, useLoaderData } from "react-router";
 import GameCard from "../pages/GameCard";
+import FAQ from "../pages/FAQ/FAQ";
 
 const Home = () => {
   const games = useLoaderData();
@@ -41,6 +42,7 @@ const Home = () => {
         </div>
 
         <NewsLetter />
+        <FAQ />
       </MyContainer>
     </div>
   );
