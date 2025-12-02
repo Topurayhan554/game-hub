@@ -29,7 +29,7 @@ const GameSection = ({ game }) => {
 
           <Link
             to={`/games/${game.id}`}
-            className="btn bg-[#FF004D] hover:bg-amber-600 mt-3 text-lg w-full transition-colors duration-300"
+            className="btn bg-blue-600 hover:bg-blue-700 mt-3 text-lg w-full transition-colors duration-300"
           >
             View Details
           </Link>

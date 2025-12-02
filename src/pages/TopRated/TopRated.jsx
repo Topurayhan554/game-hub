@@ -16,7 +16,7 @@ const TopRated = () => {
     <MyContainer>
       <title>Top Rated</title>
       <div className="text-white py-10 px-4">
-        <h1 className="text-4xl font-extrabold mb-10 text-center text-yellow-400">
+        <h1 className="text-4xl font-extrabold mb-10 text-center text-white">
           🌟 Top Rated Games 🌟
         </h1>
 
@@ -51,12 +51,12 @@ const TopRated = () => {
                   />
                   <div className="flex flex-col items-center p-6 mb-5">
                     <h2 className="text-2xl font-semibold">{game.title}</h2>
-                    <p className="text-yellow-400 mt-1 text-lg">
+                    <p className="text-white mt-1 text-lg">
                       ⭐ Rating: {game.ratings}
                     </p>
                     <a
                       href="#"
-                      className="mt-4 inline-block bg-yellow-500 text-black px-6 py-2 rounded-lg font-semibold hover:bg-yellow-400 transition-colors duration-300"
+                      className="mt-4 inline-block bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 rounded-lg font-semibold transition-colors duration-300"
                     >
                       Download Now
                     </a>

@@ -45,7 +45,7 @@ const Navbar = () => {
   return (
     <div className="bg-[#0D0D0D] text-white fixed top-0 left-0 z-[999] w-full ">
       <MyContainer>
-        <div className="navbar shadow-sm">
+        <div className="navbar shadow-sm px-0 mx-0">
           <div className="navbar-start">
             <div className="dropdown">
               <div
@@ -94,15 +94,13 @@ const Navbar = () => {
           </div>
           <div className="navbar-end">
             {loading ? (
-              <RingLoader />
+              <RingLoader className="text-white bg-white rounded-full" />
             ) : user ? (
               <div className="text-center space-y-3">
                 <button
                   className=""
                   popoverTarget="popover-1"
-                  style={
-                    { anchorName: "--anchor-1" } /* as React.CSSProperties */
-                  }
+                  style={{ anchorName: "--anchor-1" }}
                 >
                   <img
                     src={user?.photoURL || "https://via.placeholder.com/88"}
@@ -115,11 +113,9 @@ const Navbar = () => {
                   className="dropdown dropdown-left menu w-52 rounded-box bg-[#FF004D] text-white shadow-sm"
                   popover="auto"
                   id="popover-1"
-                  style={
-                    {
-                      positionAnchor: "--anchor-1",
-                    } /* as React.CSSProperties */
-                  }
+                  style={{
+                    positionAnchor: "--anchor-1",
+                  }}
                 >
                   <h2 className="text-xl font-semibold">{user?.displayName}</h2>
                   <p className="my-2">

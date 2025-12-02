@@ -4,13 +4,14 @@ import Banner from "../pages/Banner";
 import GameSection from "../pages/GameSection";
 import NewsLetter from "../pages/NewsLetter";
 import { Link, useLoaderData } from "react-router";
+import GameCard from "../pages/GameCard";
 
 const Home = () => {
   const games = useLoaderData();
   // console.log(games);
 
   const sortGames = [...games].sort((a, b) => b.ratings - a.ratings);
-  const topGames = sortGames.slice(0, 3);
+  const topGames = sortGames.slice(0, 8);
 
   return (
     <div>
@@ -18,13 +19,13 @@ const Home = () => {
         {/* Banner Section */}
         <Banner />
 
-        <h1 className="text-3xl font-semibold mt-10 mb-6 text-center md:text-left">
+        <h1 className="text-3xl font-semibold mt-10 mb-6 text-center">
           Popular Games
         </h1>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
           {topGames.map((game) => (
-            <GameSection key={game.id} game={game}></GameSection>
+            <GameCard key={game.id} game={game}></GameCard>
           ))}
         </div>
 
@@ -32,7 +33,7 @@ const Home = () => {
           <hr className="flex-grow border-t border-gray-400 w-full sm:w-auto" />
           <Link
             to={"/games"}
-            className="mx-4 my-4 sm:my-0 px-6 py-2 bg-[#FF004D] hover:bg-amber-600 text-white font-semibold rounded-lg transition duration-300"
+            className="mx-4 my-4 sm:my-0 px-6 py-2 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-lg transition duration-300"
           >
             All Games
           </Link>

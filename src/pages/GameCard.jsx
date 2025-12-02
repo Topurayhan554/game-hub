@@ -35,7 +35,7 @@ const GameCard = ({ game }) => {
 
           <Link
             to={`/games/${game.id}`}
-            className="block text-center bg-[#FF004D] hover:bg-amber-600 mt-3 text-base sm:text-lg py-2 rounded-lg w-full transition-colors duration-300"
+            className="block text-center bg-blue-600 hover:bg-blue-700 mt-3 text-base sm:text-lg py-2 rounded-lg w-full transition-colors duration-300"
           >
             View Details
           </Link>
