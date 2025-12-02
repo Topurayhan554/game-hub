@@ -27,6 +27,9 @@ const Navbar = () => {
       <li>
         <MyLink to={"/about"}>About</MyLink>
       </li>
+      <li>
+        <MyLink to={"/contact-section"}>Contact</MyLink>
+      </li>
     </>
   );
   // console.log(user?.email);

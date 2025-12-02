@@ -12,6 +12,7 @@ import NotFoundForId from "../pages/NotFoundForId";
 import PrivateRouter from "../PrivateRoutes/PrivateRouter";
 import ForgetPassword from "../pages/ForgetPassword";
 import TopRated from "../pages/TopRated/TopRated";
+import ContactSection from "../pages/ContactSection/ContactSection";
 
 const router = createBrowserRouter([
   {
@@ -27,7 +28,11 @@ const router = createBrowserRouter([
       {
         path: "/games",
         loader: () => fetch("/games.json"),
-        element: <Games />,
+        element: (
+          <PrivateRouter>
+            <Games />
+          </PrivateRouter>
+        ),
       },
       {
         path: "/top-rated",
@@ -47,7 +52,19 @@ const router = createBrowserRouter([
       },
       {
         path: "/about",
-        element: <About />,
+        element: (
+          <PrivateRouter>
+            <About />
+          </PrivateRouter>
+        ),
+      },
+      {
+        path: "/contact-section",
+        element: (
+          <PrivateRouter>
+            <ContactSection />
+          </PrivateRouter>
+        ),
       },
       {
         path: "/login",
